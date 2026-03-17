@@ -1,0 +1,16 @@
+[Unit]
+Description=Dich Vu Cong Zalo OA Bot
+After=network.target
+
+[Service]
+Type=simple
+User=hv
+WorkingDirectory=/home/hv/DuAn/DichVuCong/dich-vu-cong
+EnvironmentFile=/home/hv/DuAn/DichVuCong/dich-vu-cong/.env
+ExecStart=/usr/bin/node /home/hv/DuAn/DichVuCong/dich-vu-cong/dist/server.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

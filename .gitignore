@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Production build
+dist/
+build/
+
+# Environment variables (QUAN TRỌNG - không push)
+.env
+.env.local
+.env.production
+.env.backup.*
+
+# Logs
+*.log
+logs/
+/var/log/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Data files (có thể chứa thông tin nhạy cảm)
+data/vector-store.json
+data/knowledge-metadata.json
+data/uploads/
+data/files/
+
+# Backup files
+*.backup
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+
+# Temporary files
+tmp/
+temp/
